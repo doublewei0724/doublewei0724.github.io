@@ -63,8 +63,9 @@ a { color: var(--orange-dark); }
 }
 .btn:hover { transform: translateY(-1px); }
 .btn.mint { background: var(--mint); box-shadow: 0 4px 0 var(--mint-dark); }
-.btn.soon { background: var(--brown); box-shadow: 0 4px 0 #3e2f24; cursor: default; }
-.btn.soon:hover { transform: none; }
+/* Apple's own badge (img/app-store-badge.svg, black, 繁體中文): kept as Apple gives it, no shadow or tilt. */
+.appstore { display: inline-flex; }
+.appstore img { display: block; width: auto; height: 52px; }
 .btn.small { padding: 8px 16px; font-size: 15px; }
 .btn svg { width: 20px; height: 20px; fill: currentColor; }
 
